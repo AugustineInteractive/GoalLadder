@@ -27,7 +27,7 @@ A ladder can be a single step if you just want a plain goal. Ladders can have an
 
 ## Installing
 
-Grab the latest build from the [Releases](https://github.com/WyldVeil/GoalLadder/releases) page.
+Grab the latest build from the [Releases](https://github.com/AugustineInteractive/GoalLadder/releases) page.
 
 | Platform | File |
 |---|---|
@@ -64,7 +64,7 @@ Tauri 2, React and TypeScript. The colours are from the [Nord](https://www.nordt
 
 ## License
 
-Copyright 2026 WyldVeil (https://github.com/WyldVeil/GoalLadder).
+Copyright 2026 Augustine Interactive (https://github.com/AugustineInteractive/GoalLadder).
 
 Goal Ladder is free for **non-commercial** use under the
 [PolyForm Noncommercial License 1.0.0](LICENSE): personal use, study, hobby

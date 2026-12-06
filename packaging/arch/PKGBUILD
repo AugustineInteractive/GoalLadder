@@ -1,11 +1,11 @@
-# Maintainer: WyldVeil
+# Maintainer: Augustine Interactive
 pkgname=goalladder-bin
 _pkgname=GoalLadder
 pkgver=1.1.1
 pkgrel=1
 pkgdesc="Goal Ladder: a simple goal tracker where each goal unlocks the next"
 arch=('x86_64')
-url="https://github.com/WyldVeil/GoalLadder"
+url="https://github.com/AugustineInteractive/GoalLadder"
 license=('PolyForm-Noncommercial-1.0.0')
 depends=('webkit2gtk-4.1' 'gtk3')
 provides=('goalladder')

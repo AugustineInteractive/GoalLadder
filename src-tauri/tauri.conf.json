@@ -42,7 +42,7 @@
       "icons/icon.icns",
       "icons/icon.ico"
     ],
-    "publisher": "WyldVeil",
+    "publisher": "Augustine Interactive",
     "category": "Productivity",
     "shortDescription": "Goals that unlock one after another",
     "longDescription": "A simple goal tracker. Write down a goal and, if it leads somewhere, what comes after it. Only the next step is in focus; later steps stay locked until you reach the one before. Everything is stored locally.",
